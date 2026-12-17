@@ -1,4 +1,4 @@
-/* Shared by all four looks: mobile-menu toggle, lightbox, small utilities */
+/* Shared by all three looks: mobile-menu toggle, lightbox, small utilities */
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .menu-toggle{display:none;background:none;border:0;color:inherit;cursor:pointer;padding:12px 10px;margin-right:-10px;font:inherit;line-height:1}
 .menu-toggle .bars,.menu-toggle .bars::before,.menu-toggle .bars::after{display:block;width:24px;height:2px;background:currentColor;content:"";transition:transform .25s ease,background .2s ease}

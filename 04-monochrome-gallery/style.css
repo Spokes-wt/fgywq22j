@@ -246,3 +246,22 @@ footer{padding:60px 0 50px;border-top:1px solid var(--ink)}
   .contact.page{padding:56px 0 72px}
   .foot-links{flex-direction:column}
 }
+
+/* ================= drafts-v5: beyond the cookie-cutter ================= */
+.contrast{padding-top:130px}
+.contrast-head{display:grid;grid-template-columns:1fr 1.2fr;gap:60px;align-items:end;margin-bottom:50px}
+.contrast .voice-line{font-size:20px;line-height:1.55;max-width:48ch}
+.pairs{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.pair{display:grid;grid-template-columns:34% 1fr;gap:12px;align-items:end}
+.before-ref img{width:100%;aspect-ratio:3/4;object-fit:cover;filter:grayscale(1);opacity:.9;border:1px solid var(--hair)}
+.before-ref figcaption,.done-ref figcaption{font-size:12px;padding-top:8px}
+.before-ref figcaption span{display:block;margin:0 0 2px;font-size:10px}
+.done-ref img{width:100%;aspect-ratio:4/4.6;height:auto;object-fit:cover}
+.contrast-note{margin-top:30px;font-size:13.5px;color:var(--mute);max-width:80ch}
+.contrast-note strong{color:var(--ink);font-weight:500}
+@media (max-width:900px){
+  .contrast{padding-top:80px}
+  .contrast-head{grid-template-columns:1fr;gap:18px;margin-bottom:32px}
+  .contrast .voice-line{font-size:17px}
+  .pairs{grid-template-columns:1fr;gap:30px}
+}
